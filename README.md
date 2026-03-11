@@ -1,18 +1,34 @@
-## Getting Started
+# Métodos Numéricos en Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Aplicación desarrollada en **Java** que implementa diferentes **métodos numéricos** para resolver problemas matemáticos como redondeo de números, aproximaciones mediante series y determinación de raíces de funciones.
 
-## Folder Structure
+## Funcionalidades
 
-The workspace contains two folders by default, where:
+* Redondeo de números con control de precisión.
+* Métodos iterativos utilizando:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+  * Serie de **Taylor**
+  * Serie de **Maclaurin**
+* Determinación de raíces mediante el **método de bisección**.
+* Cálculo de **error aproximado, exactitud y precisión** de los resultados.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Tecnologías utilizadas
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+* Java
+* Swing (JOptionPane para interacción con el usuario)
+* Librería **JEP / DJep** para evaluación y derivación de expresiones matemáticas.
 
-## Dependency Management
+## Cómo funciona
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+El programa muestra un menú donde el usuario puede elegir entre:
+
+1. **Redondeo** de números a una cantidad específica de dígitos.
+2. **Métodos iterativos** para aproximar valores de funciones matemáticas.
+3. **Determinación de raíces** usando el método de bisección.
+
+El usuario introduce la función, valores iniciales, criterio de paro y niveles de redondeo para obtener la aproximación deseada.
+
+## Autor
+
+Ian Marcel Castrejón Cuevas
+Ingeniería en Sistemas Computacionales
